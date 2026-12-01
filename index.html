@@ -360,6 +360,48 @@
 
     <div class="work-item">
       <div class="work-thumb">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- finite memory compresses inputs into reusable features -->
+          <g fill="#c8c2b0">
+            <circle cx="8" cy="18" r="2"/>
+            <circle cx="8" cy="32" r="2"/>
+            <circle cx="8" cy="46" r="2"/>
+          </g>
+          <g stroke="#c8c2b0" stroke-width="0.8" fill="none">
+            <path d="M12 18 L24 28 M12 32 L24 32 M12 46 L24 36"/>
+          </g>
+          <rect x="24" y="24" width="16" height="16" rx="3" fill="none" stroke="#c25b3f" stroke-width="1.4"/>
+          <circle class="anim-win" cx="32" cy="32" r="2.5" fill="#c25b3f"/>
+          <path d="M28 24 C16 8 48 8 36 24" fill="none" stroke="#c25b3f" stroke-width="0.9"/>
+          <path d="M35 19 L36 24 L40 21" fill="none" stroke="#c25b3f" stroke-width="0.9"/>
+          <line x1="40" y1="32" x2="51" y2="32" stroke="#c25b3f" stroke-width="0.9"/>
+          <path d="M56 22 L51 32 L56 42 L61 32 Z" fill="none" stroke="#c25b3f" stroke-width="1.2"/>
+        </svg>
+      </div>
+      <div class="work-body">
+        <div class="title">
+          <a href="https://arxiv.org/abs/2611.40596">When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models</a>
+        </div>
+        <div class="meta">
+          C. F. Park*, F. Yang*
+          <span class="dot">·</span>
+          <span class="venue">arXiv preprint</span>
+          <span class="dot">·</span>
+          2026
+        </div>
+        <div class="blurb">
+          Language-trained recurrent models use memory cues mainly through exact matching.
+          Limited memory can nevertheless improve learning: compression pressure encourages
+          features that generalize beyond recalled pixels.
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40596">arxiv</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-thumb">
         <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
           <!-- unlucky seed: scattered representation -->
           <g fill="#c8c2b0">
@@ -399,8 +441,8 @@
         </div>
         <div class="blurb">
           Seeds with matched pretraining loss generalize very differently after fine-tuning.
-          Distilling a lucky seed's representations — not its behavior — into an unlucky one
-          unlocks generalization; replicated in Pythia-160M / 410M.
+          Distilling a lucky seed's representations into an unlucky one
+          unlocks generalization.
         </div>
         <div class="links">
           <a href="https://arxiv.org/abs/2611.28777">arxiv</a>
@@ -875,7 +917,7 @@
       </div>
 
       <div class="colophon">
-        Cambridge, MA &nbsp;·&nbsp; last updated 2026-11
+        Cambridge, MA &nbsp;·&nbsp; last updated 2026-12
       </div>
     </footer>
 
@@ -905,6 +947,7 @@
 
     <div class="block">
       <div class="tag">current</div>
+      <div class="line">→ <a href="https://arxiv.org/abs/2611.40596">When Less Memory Helps</a></div>
       <div class="line">→ <a href="https://arxiv.org/abs/2611.28777">Representation Lottery</a></div>
       <div class="line">→ <a href="https://fumingyang-felix.github.io/feature-lottery-demo/">Feature Lottery</a></div>
       <div class="line">→ <a href="#">5% SAE Lottery</a></div>
